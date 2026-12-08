@@ -6,7 +6,7 @@ name: Build conda package
 on:
   push:
 
-  workflow_call:
+  pull_request:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
