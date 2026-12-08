@@ -10,7 +10,7 @@ source:
   sha256: 2028e3bd661cf085fde7d88bb95d67ab88f96893295d51cbbfbca008c6d9c027
 
 build:
-  number: 1
+  number: 2
   skip: true  # [py<310]
   script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
 
