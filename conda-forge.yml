@@ -1,11 +1,20 @@
 github:
   branch_name: main
   tooling_branch_name: main
+github_actions:
+  triggers:
+    - push
+    - workflow_call
 conda_build:
   error_overlinking: true
 conda_forge_output_validation: true
 noarch_platforms:
   - linux_64
   - win_64
+workflow_settings:
+  store_build_artifacts:
+    - provider: github_actions
+      platform: [linux_64, win_64]
+      value: true
 bot:
   automerge: true
