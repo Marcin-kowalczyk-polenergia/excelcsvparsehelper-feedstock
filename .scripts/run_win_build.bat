@@ -78,7 +78,8 @@ set "CONDA_LIBMAMBA_SOLVER_NO_CHANNELS_FROM_INSTALLED=1"
 :: Set basic configuration
 echo Setting up configuration
 setup_conda_rc "%FEEDSTOCK_ROOT%" "%RECIPE_ROOT%" "%CONFIG_FILE%"
-if !errorlevel! neq 0 exit /b !errorlevel!echo Running build setup
+if !errorlevel! neq 0 exit /b !errorlevel!
+echo Running build setup
 CALL run_conda_forge_build_setup
 
 
