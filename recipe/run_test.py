@@ -3,7 +3,7 @@ from tempfile import TemporaryDirectory
 
 from openpyxl import Workbook, load_workbook
 
-from ExcelCSVParseHelper import insert_data_to_excel, set_source
+from ExcelCSVParseHelper import insert_data_to_excel, prepare_cells, set_source
 
 
 with TemporaryDirectory() as directory:
@@ -35,3 +35,7 @@ with TemporaryDirectory() as directory:
         workbook.close()
 
 print("Verified CSV-to-XLSX text and numeric cell values.")
+
+assert prepare_cells(prefix="A", leng=9, start=0, skip_after_four=True)[:9] == [
+    "A1", "A2", "A3", "A4", "A6", "A7", "A8", "A9", "A11",
+]
