@@ -1,5 +1,5 @@
 {% set name = "excelcsvparsehelper" %}
-{% set version = "1.2.3" %}
+{% set version = "1.2.4" %}
 
 package:
   name: {{ name }}
@@ -7,12 +7,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2028e3bd661cf085fde7d88bb95d67ab88f96893295d51cbbfbca008c6d9c027
-  patches:
-    - preserve-skipped-rows.patch
+  sha256: 456f81f3cba61d258def090b856b9493c541cb80aaf8fa25e560707aa1392708
 
 build:
-  number: 3
+  number: 0
   skip: true  # [py<310]
   script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
 
@@ -20,7 +18,7 @@ requirements:
   host:
     - python
     - pip
-    - setuptools
+    - setuptools >=77
   run:
     - python
     - pandas >=2.0
