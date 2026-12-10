@@ -1,5 +1,5 @@
 {% set name = "excelcsvparsehelper" %}
-{% set version = "1.2.4" %}
+{% set version = "1.2.5" %}
 
 package:
   name: {{ name }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 456f81f3cba61d258def090b856b9493c541cb80aaf8fa25e560707aa1392708
+  sha256: 8fbde8677ba83c2d233b0e256dce20a00df08777346dc25aaf31cc6c45cb9c6e
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
 
