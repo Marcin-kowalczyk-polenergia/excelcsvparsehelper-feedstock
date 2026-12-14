@@ -10,7 +10,7 @@ source:
   sha256: 63371a80622f238f4e5f82750b0fd00d48d7ef308d09b69ee7e33e21cfa86d49
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
 
