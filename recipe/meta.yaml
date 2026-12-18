@@ -1,5 +1,5 @@
 {% set name = "excelcsvparsehelper" %}
-{% set version = "1.3.3" %}
+{% set version = "1.3.4" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 233e9508710d645417bf32e079abd81c6cf637ba230abb887469447066d8c431
+  sha256: a3a8c42b739a6236b8e23994233f1d2968ffac6652bd7c9cde6198af5b8e8bc5
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
     - python >={{ python_min }}
     - pandas >=2.0
     - openpyxl >=3.1.5
-    - lockfilesemaphore >=3.1.2
+    - lockfilesemaphore >=3.1.3
     - __unix  # [unix]
     - __win  # [win]
     - psutil  # [win]
