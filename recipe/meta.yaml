@@ -18,7 +18,7 @@ requirements:
   host:
     - python {{ python_min }}.*
     - pip
-    - setuptools >=77
+    - setuptools >=77.0.3
   run:
     - python >={{ python_min }}
     - pandas >=2.0
@@ -30,11 +30,15 @@ requirements:
     - pywin32  # [win]
 
 test:
+  source_files:
+    - tests/*.py
   imports:
     - ExcelCSVParseHelper
   commands:
     - pip check
+    - python -m pytest -q tests
   requires:
+    - pytest
     - pip
     - python {{ python_min }}.*
 
