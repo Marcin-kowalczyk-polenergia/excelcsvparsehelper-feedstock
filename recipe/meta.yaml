@@ -23,7 +23,7 @@ requirements:
     - python >={{ python_min }}
     - pandas >=2.0
     - openpyxl >=3.1.5
-    - lockfilesemaphore >=3.1.3
+    - lockfilesemaphore >=3.1.5
     - __unix  # [unix]
     - __win  # [win]
     - psutil  # [win]
